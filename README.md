@@ -36,8 +36,8 @@ cd rogue-mentor
 npm install
 
 # Environment configuration
-# Create a .env.local file and add:
-# VITE_GEMINI_API_KEY=your_api_key
+# Add GEMINI_API_KEY to your Vercel project environment variables.
+# Never expose the Gemini API key in frontend environment variables.
 
 # Start development server
 npm run dev
